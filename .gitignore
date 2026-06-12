@@ -1,0 +1,87 @@
+# =====================================================
+# DayPlan-Windows 项目 .gitignore
+# =====================================================
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------- 虚拟环境 ----------
+venv/
+.venv/
+env/
+
+# ---------- PyInstaller 打包产物（不进 git） ----------
+build/
+dist/
+*.spec.bak
+
+# ---------- 安装包产物（通过 GitHub Releases 分发） ----------
+installer_output/
+installer_files/
+
+# ---------- 截图和测试图（不进 git，留作本地参考） ----------
+*.png
+*.jpg
+*.jpeg
+*.gif
+screenshots/
+screenshots_v325/
+reports/
+test_*.png
+verify_*.png
+stats_*.png
+dayplan_v*.png
+password_dialog_*.png
+single_pie*.png
+
+# ---------- 但保留应用图标 ----------
+!app/resources/icon.png
+!app/resources/icon.ico
+
+# ---------- IDE / 编辑器 ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- 系统文件 ----------
+$RECYCLE.BIN/
+*.lnk
+
+# ---------- 临时文件 ----------
+*.tmp
+*.log
+*.bak
+*.old
+*.orig
+nul
+
+# ---------- 用户数据（运行时生成） ----------
+*.db
+*.sqlite
+*.sqlite3
+data/user/
+userdata/
+*.json.bak
+
+# ---------- Hermes 内部 ----------
+.hermes/
+
+# ---------- 敏感信息（万一泄露） ----------
+.env
+.env.local
+*.secret
+credentials.json
